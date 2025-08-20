@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Humans Care — Suman Medihub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <div>
+          <h1>Humans Care</h1>
+          <small class="muted">Suman Medihub</small>
+        </div>
+      </div>
+
+      <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#book">Book Now</a>
+      </nav>
+    </div>
+
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h2>Your health, our mission.</h2>
+          <p>Premium, compassionate healthcare with modern facilities, 24×7 emergency, and expert specialists.</p>
+          <div class="actions">
+            <a class="btn primary" href="#book">Book Appointment</a>
+            <a class="btn ghost" href="#services">Explore Services</a>
+          </div>
+          <ul class="badges">
+            <li>ISO Certified</li>
+            <li>24×7 Emergency</li>
+            <li>Cashless Insurance</li>
+          </ul>
+        </div>
+        <img class="hero-img" src="assets/hero-doctor.png" alt="Doctor illustration">
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="services" class="grid-section">
+      <div class="container">
+        <h3 class="section-title">Our Services</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>General Medicine</h4>
+            <p>Complete primary care and health check-ups.</p>
+          </article>
+          <article class="card">
+            <h4>Cardiology</h4>
+            <p>Heart screening, ECG, echo & specialist consults.</p>
+          </article>
+          <article class="card">
+            <h4>Orthopedics</h4>
+            <p>Bone & joint care, physiotherapy, sports injury.</p>
+          </article>
+          <article class="card">
+            <h4>Pediatrics</h4>
+            <p>Child wellness, vaccinations, nutrition guidance.</p>
+          </article>
+          <article class="card">
+            <h4>Gynecology</h4>
+            <p>Women's health, maternity & fertility support.</p>
+          </article>
+          <article class="card">
+            <h4>Diagnostics</h4>
+            <p>Pathology, radiology, and advanced imaging.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors" class="doctors-section">
+      <div class="container">
+        <h3 class="section-title">Our Doctors</h3>
+        <div id="doctorsGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="book" class="book-section">
+      <div class="container">
+        <h3 class="section-title">Book Appointment</h3>
+        <form id="bookForm" class="card form-card">
+          <div class="form-row">
+            <label>Full Name <input name="name" required></label>
+            <label>Phone <input name="phone" type="tel" required></label>
+          </div>
+          <div class="form-row">
+            <label>Department
+              <select name="dept" required>
+                <option>General</option>
+                <option>Cardiology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Gynecology</option>
+                <option>Diagnostics</option>
+              </select>
+            </label>
+            <label>Preferred Date <input name="date" type="date" required></label>
+          </div>
+          <button class="btn primary" type="submit">Submit</button>
+          <p id="bookMsg" class="muted"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h3 class="section-title">Contact Us</h3>
+        <div class="grid">
+          <div class="card">
+            <h4>Address</h4>
+            <p>Humans Care — Suman Medihub<br/>123 Wellness Ave, Your City</p>
+          </div>
+          <div class="card">
+            <h4>Phone</h4>
+            <p>+91 98765 43210</p>
+          </div>
+          <div class="card">
+            <h4>Email</h4>
+            <p>care@sumanmedihub.example</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Humans Care — Suman Medihub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
